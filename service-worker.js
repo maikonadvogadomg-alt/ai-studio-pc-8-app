@@ -1,10 +1,20 @@
-// service-worker.js — gerado pelo Mini SK em 05/12/2026, 13:46:19
+// service-worker.js — gerado pelo Mini SK em 05/12/2026, 13:51:40
 // Não precisa mexer: ele guarda sozinho o que o app usa.
 const PREFIXO = 'sk-ai-studio-pc-8-';
-const CACHE = PREFIXO + 'mxan9uia';
+const CACHE = PREFIXO + 'mxangpwf';
 // Lista feita automaticamente (para funcionar sem internet logo após instalar)
 const GUARDAR = [
   "./",
+  "./android/app/build.gradle",
+  "./android/app/src/main/AndroidManifest.xml",
+  "./android/app/src/main/assets/__ponte.js",
+  "./android/app/src/main/java/app/minisk/shell/MainActivity.java",
+  "./android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+  "./android/app/src/main/res/xml/rede.xml",
+  "./android/build.gradle",
+  "./android/gradle.properties",
+  "./android/settings.gradle",
+  "./apk.config.json",
   "./app/favicon.ico",
   "./app/ferramentas/banco-neon.html",
   "./app/ferramentas/chat-rapido.html",

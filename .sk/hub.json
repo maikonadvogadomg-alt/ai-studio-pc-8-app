@@ -69,7 +69,7 @@
       "path": "app/index.html",
       "nome": "AI Studio PC",
       "desc": "",
-      "on": false,
+      "on": true,
       "icone": "app/icons/icon.svg"
     },
     {
@@ -83,7 +83,7 @@
       "path": "ferramentas/hub.html",
       "nome": "Ferramentas montadas",
       "desc": "",
-      "on": true,
+      "on": false,
       "icone": ""
     }
   ],

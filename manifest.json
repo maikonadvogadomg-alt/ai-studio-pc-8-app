@@ -93,8 +93,8 @@
   ],
   "shortcuts": [
     {
-      "name": "Ferramentas montadas",
-      "url": "ferramentas/hub.html"
+      "name": "AI Studio PC",
+      "url": "app/index.html"
     }
   ]
 }
